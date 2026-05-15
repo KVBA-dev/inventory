@@ -1,0 +1,40 @@
+{
+	"items": [
+		{
+			"id": "item1",
+			"name": "Item 1",
+			"max_stack": 100,
+			"texture": "res/item1.png"
+		},
+		{
+			"id": "item2",
+			"name": "Item 2",
+			"max_stack": 20,
+			"texture": "res/item2.png"
+		},
+		{
+			"id": "item3",
+			"name": "Item 3",
+			"max_stack": 50,
+			"texture": "res/item3.png"
+		},
+		{
+			"id": "item4",
+			"name": "Item 4",
+			"max_stack": 1,
+			"texture": "res/item4.png"
+		},
+		{
+			"id": "item5",
+			"name": "Item 5",
+			"max_stack": 1,
+			"texture": "res/item5.png"
+		},
+		{
+			"id": "item6",
+			"name": "Item 6",
+			"max_stack": 20,
+			"texture": ""
+		}
+	]
+}
